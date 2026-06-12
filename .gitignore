@@ -1,0 +1,29 @@
+# ===== Unreal Engine 產生物（不進版控）=====
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# 各層級保險（任意子目錄下的同名資料夾）
+**/Binaries/
+**/Intermediate/
+**/DerivedDataCache/
+**/Saved/
+
+# ===== IDE / 編輯器暫存 =====
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.sln.docstates
+*.suo
+*.user
+*.xcodeproj
+*.xcworkspace
+
+# ===== 超過 GitHub 100MB 單檔限制的 GhostSamurai 地圖貼圖（地圖 demo 用，非核心）=====
+Content/GhostSamurai_Bundle/GhostSamurai/Map/Materials/Texture/T_Ground_BaseColor.uasset
+Content/GhostSamurai_Bundle/GhostSamurai/Map/Materials/Texture/T_Ground_Normal.uasset
+Content/GhostSamurai_Bundle/GhostSamurai/Map/Materials/Texture/T_Ground_ORD.uasset

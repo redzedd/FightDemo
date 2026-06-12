@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "unrealMCP": {
+      "type": "stdio",
+      "command": "C:/Users/redze/.local/bin/uv.exe",
+      "args": [
+        "--directory",
+        "C:/Users/redze/Desktop/unreal-engine-mcp/Python",
+        "run",
+        "unreal_mcp_server_advanced.py"
+      ],
+      "env": {}
+    }
+  }
+}
